@@ -1,6 +1,6 @@
 cask "nolive" do
-  version "26.12.21"
-  sha256 "281414cb3147d196c186ca6c3b0e7c2b253657325ef0859172a9809882fb82c0"
+  version "26.12.23"
+  sha256 "1388bcb74c041cc8029a6bec4ee6464e565b36928c4aff894631b46e51d519f5"
 
   url "https://github.com/syscl/NoLive/releases/download/v#{version}/NoLive-v#{version}-macos-arm64.zip"
   name "NoLive"
